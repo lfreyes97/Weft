@@ -1,0 +1,12 @@
+[package]
+name = "weft"
+version = "0.1.0"
+edition = "2024"
+description = "Búsqueda de código para proyectos Typst"
+
+[dependencies]
+typst-syntax = "0.15.1"
+ignore = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.43", default-features = false, features = ["bundled-full"] }
